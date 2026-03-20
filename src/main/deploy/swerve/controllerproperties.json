@@ -1,0 +1,8 @@
+{
+  "heading": {
+    "p": 3.0,
+    "i": 0.0,
+    "d": 0.01
+  },
+  "angleJoystickRadiusDeadband": 0.5
+}
