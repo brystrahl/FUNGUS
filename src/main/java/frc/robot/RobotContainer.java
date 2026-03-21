@@ -13,6 +13,7 @@ import edu.wpi.first.wpilibj2.command.InstantCommand;
 import edu.wpi.first.wpilibj2.command.RunCommand;
 import edu.wpi.first.wpilibj2.command.button.JoystickButton;
 import com.pathplanner.lib.auto.AutoBuilder;
+import com.pathplanner.lib.auto.NamedCommands;
 import com.pathplanner.lib.config.PIDConstants;
 import com.pathplanner.lib.config.RobotConfig;
 import com.pathplanner.lib.controllers.PPHolonomicDriveController;
@@ -131,6 +132,18 @@ public class RobotContainer {
     }
 
     private void configureAuto() {
+        // Register named commands used by PathPlanner autos
+        NamedCommands.registerCommand("drop intake",
+            new InstantCommand(m_intake::setPivotOut, m_intake));
+        NamedCommands.registerCommand("run intake",
+            new RunCommand(() -> m_intake.setRollerActive(true), m_intake)
+                .withTimeout(AutoConstants.kAutoIntakeDurationSec)
+                .andThen(() -> m_intake.setRollerActive(false)));
+        NamedCommands.registerCommand("shoot",
+            new RunCommand(() -> m_shooter.runShooter(Constants.ShooterConstants.kShooterCmd), m_shooter)
+                .withTimeout(AutoConstants.kAutoShootDurationSec)
+                .andThen(m_shooter::stopShooter));
+
         try {
             RobotConfig config = RobotConfig.fromGUISettings();
 

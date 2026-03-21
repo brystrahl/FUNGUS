@@ -52,9 +52,7 @@ public final class Constants {
         public static final int kIndexerCurrentLimit = 40;
 
         // Commands / tuning
-        public static final double kShooterCmd          = 0.8
-        
-        5;
+        public static final double kShooterCmd          = 0.85;
         public static final double kIndexerFeedCmd      = 0.60;
     }
 
@@ -71,5 +69,9 @@ public final class Constants {
         public static final double kRotationP = 4.0;
         public static final double kRotationI = 0.0;
         public static final double kRotationD = 0.0;
+
+        // Named command durations (seconds)
+        public static final double kAutoIntakeDurationSec = 5.0;
+        public static final double kAutoShootDurationSec = 5.0;
     }
 }
