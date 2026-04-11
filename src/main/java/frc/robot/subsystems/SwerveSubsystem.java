@@ -39,6 +39,7 @@ public class SwerveSubsystem extends SubsystemBase {
     @Override
     public void periodic() {
         m_field.setRobotPose(getPose());
+        m_swerveDrive.updateOdometry();
 
         SmartDashboard.putNumber("Drive/HeadingDeg", getHeadingDegrees());
         SmartDashboard.putNumber("Drive/PoseX", getPose().getX());
@@ -86,3 +87,5 @@ public class SwerveSubsystem extends SubsystemBase {
     }
 
 }
+
+

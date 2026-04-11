@@ -3,25 +3,25 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 5.547,
-        "y": 7.43
+        "x": 3.5251957295373675,
+        "y": 4.0403795966785285
       },
       "prevControl": null,
       "nextControl": {
-        "x": 1.3962162162162164,
-        "y": 7.481501095690285
+        "x": 4.160301411549641,
+        "y": 3.8046619070959933
       },
       "isLocked": false,
       "linkedName": null
     },
     {
       "anchor": {
-        "x": 3.4077428780131482,
-        "y": 3.996563184806428
+        "x": 0.9907435897435914,
+        "y": 4.988512820512821
       },
       "prevControl": {
-        "x": 3.830547845142439,
-        "y": 7.353378378378378
+        "x": 0.5469153264882458,
+        "y": 5.138205445812496
       },
       "nextControl": null,
       "isLocked": false,
@@ -42,13 +42,13 @@
   },
   "goalEndState": {
     "velocity": 0,
-    "rotation": 0.0
+    "rotation": -23.962488974578065
   },
   "reversed": false,
-  "folder": "left",
+  "folder": "back side",
   "idealStartingState": {
     "velocity": 0,
-    "rotation": 179.04185840830561
+    "rotation": 0.0
   },
   "useDefaultConstraints": true
 }

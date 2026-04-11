@@ -3,8 +3,9 @@
   "robotLength": 0.9,
   "holonomicMode": true,
   "pathFolders": [
-    "right",
-    "left"
+    "left",
+    "back side",
+    "right"
   ],
   "autoFolders": [],
   "defaultMaxVel": 3.0,
@@ -17,8 +18,8 @@
   "robotTrackwidth": 0.546,
   "driveWheelRadius": 0.048,
   "driveGearing": 5.143,
-  "maxDriveSpeed": 5.45,
-  "driveMotorType": "krakenX60",
+  "maxDriveSpeed": 5.485,
+  "driveMotorType": "NEO",
   "driveCurrentLimit": 60.0,
   "wheelCOF": 1.2,
   "flModuleX": 0.273,
