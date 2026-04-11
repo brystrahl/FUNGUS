@@ -36,6 +36,9 @@ public class RobotContainer {
     // Field-relative toggle state (default: on)
     private boolean m_fieldRelative = true;
 
+    // Intake toggle state (default: off)
+    private boolean m_intakeActive = false;
+
     // Autonomous selector
     private SendableChooser<Command> m_autoChooser;
 
@@ -108,8 +111,10 @@ public class RobotContainer {
 
         // BUTTON 2 (Thumb): Run intake rollers while held.
         new JoystickButton(m_driverController, 2)
-            .whileTrue(new RunCommand(() -> m_intake.setRollerActive(true),  m_intake))
-            .onFalse(new InstantCommand(() -> m_intake.setRollerActive(false), m_intake));
+            .onTrue(new InstantCommand(() -> {
+                m_intakeActive = !m_intakeActive;
+                m_intake.setRollerActive(m_intakeActive);
+            }, m_intake));
 
         // // BUTTON 4: Pivot intake out.
         new JoystickButton(m_driverController, 5)

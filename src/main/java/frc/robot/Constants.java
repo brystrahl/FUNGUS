@@ -4,9 +4,9 @@ public final class Constants {
     public static final class Drive {
         // Driver tuning
         public static final double kMaxSpeedMetersPerSecond = 4.0; // smaller number makes robot drive slower
-        public static final double kDriveTurnModifier = 0.6; // smaller number makes robot turn slower
+        public static final double kDriveTurnModifier = 0.7; // smaller number makes robot turn slower
         public static final double kMaxAngularSpeedRadPerSec = Math.PI * kDriveTurnModifier;
-        public static final double kStickDeadband = 0.3;
+        public static final double kStickDeadband = 0.25;
         public static final double kTwistDeadband = 0.4;
     }
 
@@ -52,7 +52,7 @@ public final class Constants {
         public static final int kIndexerCurrentLimit = 40;
 
         // Commands / tuning
-        public static final double kShooterCmd          = 0.85;
+        public static final double kShooterCmd          = 0.70;
         public static final double kIndexerFeedCmd      = 0.60;
     }
 
